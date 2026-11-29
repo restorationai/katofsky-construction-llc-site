@@ -28,11 +28,19 @@ We do not use tracking pixels, behavioral ad networks, or third-party data broke
 
 ## How We Use Your Information
 
-Information you submit is used for one purpose: to help you. That means responding to your inquiry, scheduling an on-site estimate, documenting loss details for insurance coordination, and communicating about the scope and progress of your project. We do not use your contact information for marketing campaigns, and we do not sell or rent your data to anyone.
+Information you submit is used for one purpose: to help you. That means responding to your inquiry, scheduling an on-site estimate, documenting loss details for insurance coordination, and communicating about the scope and progress of your project. We only contact you about your request or services you asked about, and we do not sell or rent your data to anyone.
 
 ## Sharing With Third Parties
 
 We share your information only when you authorize it or when it is necessary to complete the work you hired us for. The most common example is coordinating with your insurance carrier: if you ask us to communicate with your adjuster or submit documentation on your behalf, we will do so using only the information relevant to your claim. We do not share your data with any other outside party without your explicit consent.
+
+## Text Messaging and Mobile Information
+
+Katofsky Construction LLC sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from Katofsky Construction LLC. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (412) 304-9284. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. Katofsky Construction LLC collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
 
 ## Data Retention
 
