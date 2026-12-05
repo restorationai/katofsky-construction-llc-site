@@ -1,1 +1,17 @@
-{}
+{
+  "asbestos-abatement": [
+    "Asbestos & Lead Abatement"
+  ],
+  "general-contracting": [
+    "General Contractor"
+  ],
+  "sewage-cleanup": [
+    "Basement Sewage Cleanup",
+    "Category 3 Water Cleanup",
+    "Sewage Backup Cleanup"
+  ],
+  "smoke-damage-restoration": [
+    "Smoke Odor Removal",
+    "Soot Removal"
+  ]
+}
