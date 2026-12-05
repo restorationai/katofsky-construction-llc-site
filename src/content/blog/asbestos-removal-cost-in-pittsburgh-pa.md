@@ -83,6 +83,6 @@ If you're staring at a popcorn ceiling in a Pittsburgh home built before the mid
 
 **About Katofsky Construction LLC**
 
-Katofsky Construction LLC is an IICRC Certified Firm based in Plum, PA, serving Pittsburgh and the surrounding South Hills, North Hills, and Westmoreland County communities, including Mount Lebanon and Monroeville. The company is a Pennsylvania-registered Home Improvement Contractor (HIC #090877) and operates on a 24/7 basis. Their crews handle asbestos abatement, lead paint abatement, fire and smoke damage restoration, sewage cleanup, biohazard cleanup, reconstruction, and general contracting across the region.
+Katofsky Construction LLC is an IICRC Certified Firm based in Pittsburgh, PA, serving the city and the surrounding South Hills, North Hills, and Westmoreland County communities, including Mount Lebanon and Monroeville. The company is a Pennsylvania-registered Home Improvement Contractor (HIC #090877) and operates on a 24/7 basis. Their crews handle asbestos abatement, lead paint abatement, fire and smoke damage restoration, sewage cleanup, biohazard cleanup, reconstruction, and general contracting across the region.
 
 **Need help now?** [Call Katofsky Construction LLC at (412) 304-9284](tel:+14123049284).

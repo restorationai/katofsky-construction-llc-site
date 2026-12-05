@@ -53,9 +53,9 @@ export const brand = {
   // copy). addressCity/addressState = where the business PHYSICALLY is.
   // They are usually the same and often diverge (DISS: Farrell PA office,
   // Youngstown OH target) — only the address pair may go in a PostalAddress.
-  addressCity: "Plum",
+  addressCity: "Pittsburgh",
   addressState: "PA",
-  streetAddress: "555 Davidson Rd",
+  streetAddress: "150 Leroy St",
   postalCode: "15239",
   lat: "40.4406968",
   lng: "-80.0025666",

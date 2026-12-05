@@ -69,7 +69,7 @@ Shut off water use in the affected fixtures, keep people and pets out of the are
 
 Don't run a wet vac you use for anything else, and don't let kids or pets near the area. Category 3 water carries bacteria and pathogens that need PPE and proper disinfection to handle safely, not a mop and a window fan. Once the area is contained, [Call Katofsky Construction LLC at (412) 304-9284](tel:+14123049284) to schedule an assessment and get a written scope before any demolition starts.
 
-A sewage backup is unpleasant, but it's a well-understood problem with a known process: contain it, classify it correctly, remove what can't be salvaged, disinfect to standard, and rebuild. Katofsky Construction LLC, an IICRC Certified Firm based in Plum and serving greater Pittsburgh, handles all of those steps under one roof.
+A sewage backup is unpleasant, but it's a well-understood problem with a known process: contain it, classify it correctly, remove what can't be salvaged, disinfect to standard, and rebuild. Katofsky Construction LLC, an IICRC Certified Firm based in Pittsburgh and serving the greater Pittsburgh area, handles all of those steps under one roof.
 
 ---
 

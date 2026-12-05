@@ -83,4 +83,4 @@ If you're weighing bids right now and the numbers aren't adding up the same way 
 
 **About Katofsky Construction LLC**
 
-Katofsky Construction LLC is an IICRC Certified Firm based in Plum, PA, serving Pittsburgh and the surrounding region, Pennsylvania HIC License #090877. The company handles general contracting, reconstruction, and roofing alongside its restoration services, coordinating permits, subcontractors, and inspections on renovation and rebuild projects across the Pittsburgh area.
+Katofsky Construction LLC is an IICRC Certified Firm based in Pittsburgh, PA, serving the city and the surrounding region, Pennsylvania HIC License #090877. The company handles general contracting, reconstruction, and roofing alongside its restoration services, coordinating permits, subcontractors, and inspections on renovation and rebuild projects across the Pittsburgh area.

@@ -65,4 +65,4 @@ A positive test result isn't necessarily bad news. It means you can scope the wo
 
 **About Katofsky Construction LLC**
 
-Katofsky Construction LLC is an IICRC Certified Firm based in Plum, PA (license #090877), serving Pittsburgh and surrounding communities including Penn Hills, McCandless, Bethel Park, and Mount Lebanon. Their crews handle asbestos abatement, lead paint abatement, fire and smoke damage restoration, reconstruction, roofing, and related general contracting work, with Michael Katofsky and the team overseeing projects from initial testing through the final rebuild.
+Katofsky Construction LLC is an IICRC Certified Firm based in Pittsburgh, PA (license #090877), serving Pittsburgh and surrounding communities including Penn Hills, McCandless, Bethel Park, and Mount Lebanon. Their crews handle asbestos abatement, lead paint abatement, fire and smoke damage restoration, reconstruction, roofing, and related general contracting work, with Michael Katofsky and the team overseeing projects from initial testing through the final rebuild.

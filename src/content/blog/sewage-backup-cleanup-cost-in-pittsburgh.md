@@ -88,6 +88,6 @@ If you're dealing with a backup right now, the first move is getting the water s
 
 **About Katofsky Construction LLC**
 
-The company is an IICRC Certified Firm based in Plum, PA, serving Pittsburgh and the surrounding Allegheny and Westmoreland County suburbs, including Monroeville, McKeesport, Bethel Park, and Murrysville. It holds Pennsylvania contractor license #090877 and operates on a 24/7 basis. Its technicians carry IICRC Water Damage Restoration (WRT) and Applied Microbial Remediation (AMRT) certifications, and the same crews that extract and sanitize a basement also handle the drywall, flooring, and finish work needed to rebuild it.
+The company is an IICRC Certified Firm based in Pittsburgh, PA, serving the city and the surrounding Allegheny and Westmoreland County suburbs, including Monroeville, McKeesport, Bethel Park, and Murrysville. It holds Pennsylvania contractor license #090877 and operates on a 24/7 basis. Its technicians carry IICRC Water Damage Restoration (WRT) and Applied Microbial Remediation (AMRT) certifications, and the same crews that extract and sanitize a basement also handle the drywall, flooring, and finish work needed to rebuild it.
 
 **Need help now?** [Call Katofsky Construction LLC at (412) 304-9284](tel:+14123049284).

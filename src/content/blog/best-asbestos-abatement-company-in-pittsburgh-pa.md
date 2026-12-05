@@ -68,6 +68,6 @@ If you're staring down a renovation permit held up by a positive asbestos test i
 
 **About Katofsky Construction LLC**
 
-Katofsky Construction LLC is a licensed and insured, IICRC Certified Firm (license #090877) based in Plum, PA, serving Pittsburgh and surrounding communities including Mount Lebanon, Monroeville, Penn Hills, and McCandless. The company's work spans asbestos and lead paint abatement, fire and smoke restoration, sewage cleanup, and general contracting and reconstruction across the region. More on the company's full service lineup is available on the [Katofsky Construction homepage](/).
+Katofsky Construction LLC is a licensed and insured, IICRC Certified Firm (license #090877) based in Pittsburgh, PA, serving the city and surrounding communities including Mount Lebanon, Monroeville, Penn Hills, and McCandless. The company's work spans asbestos and lead paint abatement, fire and smoke restoration, sewage cleanup, and general contracting and reconstruction across the region. More on the company's full service lineup is available on the [Katofsky Construction homepage](/).
 
 **Need help now?** [Call Katofsky Construction LLC at (412) 304-9284](tel:+14123049284).
