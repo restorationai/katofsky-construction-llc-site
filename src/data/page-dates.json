@@ -231,6 +231,10 @@
   "modified": "2026-12-05",
   "published": "2026-09-24"
  },
+ "/service-areas/allison-park-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-24"
+ },
  "/service-areas/allison-park-pa/upholstery-cleaning/": {
   "modified": "2026-12-05",
   "published": "2026-09-24"
@@ -326,6 +330,10 @@
  "/service-areas/bellevue-pa/lead-paint-abatement/": {
   "modified": "2026-12-05",
   "published": "2026-10-04"
+ },
+ "/service-areas/bellevue-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/bellevue-pa/sewage-cleanup/": {
   "modified": "2026-12-05",
@@ -423,6 +431,10 @@
   "modified": "2026-12-05",
   "published": "2026-10-03"
  },
+ "/service-areas/brentwood-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/brentwood-pa/sewage-cleanup/": {
   "modified": "2026-12-05",
   "published": "2026-10-03"
@@ -499,6 +511,10 @@
   "modified": "2026-12-05",
   "published": "2026-09-22"
  },
+ "/service-areas/castle-shannon-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-22"
+ },
  "/service-areas/castle-shannon-pa/upholstery-cleaning/": {
   "modified": "2026-12-05",
   "published": "2026-09-22"
@@ -513,6 +529,10 @@
  },
  "/service-areas/churchill-pa/carpet-cleaning/": {
   "modified": "2026-12-05",
+  "published": "2026-09-24"
+ },
+ "/service-areas/churchill-pa/roofing/": {
+  "modified": "2026-12-15",
   "published": "2026-09-24"
  },
  "/service-areas/churchill-pa/upholstery-cleaning/": {
@@ -547,6 +567,10 @@
   "modified": "2026-12-05",
   "published": "2026-09-25"
  },
+ "/service-areas/duquesne-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-24"
+ },
  "/service-areas/duquesne-pa/sewage-cleanup/": {
   "modified": "2026-12-05",
   "published": "2026-09-24"
@@ -559,6 +583,38 @@
   "modified": "2026-12-07",
   "published": "2026-09-25"
  },
+ "/service-areas/economy-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/economy-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/economy-pa/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/economy-pa/mold-inspection-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/economy-pa/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/economy-pa/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/economy-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/economy-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/etna-pa/": {
   "modified": "2026-12-05",
   "published": "2026-10-04"
@@ -566,6 +622,10 @@
  "/service-areas/etna-pa/asbestos-abatement/": {
   "modified": "2026-12-05",
   "published": "2026-10-04"
+ },
+ "/service-areas/etna-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/etna-pa/lead-paint-abatement/": {
   "modified": "2026-12-05",
@@ -578,6 +638,10 @@
  "/service-areas/etna-pa/mold-remediation/": {
   "modified": "2026-12-05",
   "published": "2026-11-10"
+ },
+ "/service-areas/etna-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/etna-pa/sewage-cleanup/": {
   "modified": "2026-12-05",
@@ -597,6 +661,10 @@
  },
  "/service-areas/forest-hills-pa/carpet-cleaning/": {
   "modified": "2026-12-05",
+  "published": "2026-09-23"
+ },
+ "/service-areas/forest-hills-pa/roofing/": {
+  "modified": "2026-12-15",
   "published": "2026-09-23"
  },
  "/service-areas/forest-hills-pa/upholstery-cleaning/": {
@@ -619,6 +687,10 @@
   "modified": "2026-12-05",
   "published": "2026-09-24"
  },
+ "/service-areas/fox-chapel-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-24"
+ },
  "/service-areas/fox-chapel-pa/upholstery-cleaning/": {
   "modified": "2026-12-05",
   "published": "2026-09-24"
@@ -627,12 +699,32 @@
   "modified": "2026-12-07",
   "published": "2026-09-25"
  },
+ "/service-areas/franklin-park-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/franklin-park-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/franklin-park-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/franklin-park-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/glenshaw-pa/": {
   "modified": "2026-12-05",
   "published": "2026-09-23"
  },
  "/service-areas/glenshaw-pa/carpet-cleaning/": {
   "modified": "2026-12-05",
+  "published": "2026-09-23"
+ },
+ "/service-areas/glenshaw-pa/roofing/": {
+  "modified": "2026-12-15",
   "published": "2026-09-23"
  },
  "/service-areas/glenshaw-pa/upholstery-cleaning/": {
@@ -855,6 +947,10 @@
   "modified": "2026-12-05",
   "published": "2026-10-08"
  },
+ "/service-areas/homestead-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/homestead-pa/sewage-cleanup/": {
   "modified": "2026-12-05",
   "published": "2026-10-05"
@@ -862,6 +958,34 @@
  "/service-areas/homestead-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/service-areas/industry-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/industry-pa/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/industry-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/industry-pa/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/industry-pa/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/industry-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/industry-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/ingram-pa/": {
   "modified": "2026-12-05",
@@ -878,6 +1002,10 @@
  "/service-areas/ingram-pa/lead-paint-abatement/": {
   "modified": "2026-12-05",
   "published": "2026-10-03"
+ },
+ "/service-areas/ingram-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/ingram-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -945,6 +1073,10 @@
  },
  "/service-areas/jefferson-hills-pa/carpet-cleaning/": {
   "modified": "2026-12-05",
+  "published": "2026-09-25"
+ },
+ "/service-areas/jefferson-hills-pa/roofing/": {
+  "modified": "2026-12-15",
   "published": "2026-09-25"
  },
  "/service-areas/jefferson-hills-pa/upholstery-cleaning/": {
@@ -1219,6 +1351,10 @@
   "modified": "2026-12-05",
   "published": "2026-11-10"
  },
+ "/service-areas/millvale-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/millvale-pa/sewage-cleanup/": {
   "modified": "2026-12-05",
   "published": "2026-10-03"
@@ -1359,6 +1495,10 @@
   "modified": "2026-12-05",
   "published": "2026-10-03"
  },
+ "/service-areas/mount-oliver-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/mount-oliver-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-12-07"
@@ -1382,6 +1522,10 @@
  "/service-areas/munhall-pa/mold-remediation/": {
   "modified": "2026-12-05",
   "published": "2026-09-25"
+ },
+ "/service-areas/munhall-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-22"
  },
  "/service-areas/munhall-pa/upholstery-cleaning/": {
   "modified": "2026-12-05",
@@ -1511,6 +1655,34 @@
   "modified": "2026-12-07",
   "published": "2026-09-25"
  },
+ "/service-areas/new-stanton-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-stanton-pa/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-stanton-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-stanton-pa/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-stanton-pa/reconstruction/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-stanton-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/new-stanton-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/north-huntingdon-pa/": {
   "modified": "2026-12-05",
   "published": "2026-09-22"
@@ -1566,6 +1738,22 @@
  "/service-areas/north-huntingdon-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-09-25"
+ },
+ "/service-areas/orchard-hills-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/orchard-hills-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/orchard-hills-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/orchard-hills-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/penn-hills-pa/": {
   "modified": "2026-12-05",
@@ -1635,6 +1823,10 @@
   "modified": "2026-12-05",
   "published": "2026-09-23"
  },
+ "/service-areas/pleasant-hills-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-23"
+ },
  "/service-areas/pleasant-hills-pa/upholstery-cleaning/": {
   "modified": "2026-12-05",
   "published": "2026-09-23"
@@ -1683,6 +1875,14 @@
   "modified": "2026-12-05",
   "published": "2026-09-22"
  },
+ "/service-areas/plum-pa/mold-inspection-testing/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-25"
+ },
+ "/service-areas/plum-pa/mold-remediation/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-25"
+ },
  "/service-areas/plum-pa/roofing/": {
   "modified": "2026-12-05",
   "published": "2026-09-22"
@@ -1707,9 +1907,17 @@
   "modified": "2026-12-05",
   "published": "2026-10-08"
  },
+ "/service-areas/rankin-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/rankin-pa/mold-inspection-testing/": {
   "modified": "2026-12-05",
   "published": "2026-11-10"
+ },
+ "/service-areas/rankin-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/rankin-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -1777,6 +1985,10 @@
  },
  "/service-areas/sewickley-hills-pa/carpet-cleaning/": {
   "modified": "2026-12-05",
+  "published": "2026-09-25"
+ },
+ "/service-areas/sewickley-hills-pa/roofing/": {
+  "modified": "2026-12-15",
   "published": "2026-09-25"
  },
  "/service-areas/sewickley-hills-pa/upholstery-cleaning/": {
@@ -1859,6 +2071,10 @@
   "modified": "2026-12-05",
   "published": "2026-11-10"
  },
+ "/service-areas/sharpsburg-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/sharpsburg-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-12-07"
@@ -1867,9 +2083,17 @@
   "modified": "2026-12-05",
   "published": "2026-10-04"
  },
+ "/service-areas/swissvale-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/swissvale-pa/lead-paint-abatement/": {
   "modified": "2026-12-05",
   "published": "2026-10-04"
+ },
+ "/service-areas/swissvale-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/swissvale-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -1878,6 +2102,14 @@
  "/service-areas/thornburg-pa/": {
   "modified": "2026-12-05",
   "published": "2026-10-04"
+ },
+ "/service-areas/thornburg-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/thornburg-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/thornburg-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -1891,6 +2123,10 @@
   "modified": "2026-12-05",
   "published": "2026-10-05"
  },
+ "/service-areas/west-homestead-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/west-homestead-pa/lead-paint-abatement/": {
   "modified": "2026-12-05",
   "published": "2026-10-05"
@@ -1902,6 +2138,10 @@
  "/service-areas/west-homestead-pa/mold-remediation/": {
   "modified": "2026-12-05",
   "published": "2026-11-10"
+ },
+ "/service-areas/west-homestead-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/west-homestead-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
@@ -1971,13 +2211,45 @@
   "modified": "2026-12-05",
   "published": "2026-10-05"
  },
+ "/service-areas/west-view-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/west-view-pa/lead-paint-abatement/": {
   "modified": "2026-12-05",
   "published": "2026-10-05"
  },
+ "/service-areas/west-view-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
  "/service-areas/west-view-pa/water-damage-restoration/": {
   "modified": "2026-12-07",
   "published": "2026-12-07"
+ },
+ "/service-areas/white-oak-pa/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/white-oak-pa/asbestos-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/white-oak-pa/carpet-cleaning/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/white-oak-pa/lead-paint-abatement/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/white-oak-pa/roofing/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
+ },
+ "/service-areas/white-oak-pa/water-damage-restoration/": {
+  "modified": "2026-12-15",
+  "published": "2026-12-15"
  },
  "/service-areas/whitehall-pa/": {
   "modified": "2026-12-05",
@@ -1985,6 +2257,14 @@
  },
  "/service-areas/whitehall-pa/carpet-cleaning/": {
   "modified": "2026-12-05",
+  "published": "2026-09-22"
+ },
+ "/service-areas/whitehall-pa/general-contracting/": {
+  "modified": "2026-12-15",
+  "published": "2026-09-22"
+ },
+ "/service-areas/whitehall-pa/roofing/": {
+  "modified": "2026-12-15",
   "published": "2026-09-22"
  },
  "/service-areas/whitehall-pa/upholstery-cleaning/": {
@@ -2013,6 +2293,10 @@
  },
  "/service-areas/wilkinsburg-pa/lead-paint-abatement/": {
   "modified": "2026-12-05",
+  "published": "2026-09-23"
+ },
+ "/service-areas/wilkinsburg-pa/roofing/": {
+  "modified": "2026-12-15",
   "published": "2026-09-23"
  },
  "/service-areas/wilkinsburg-pa/upholstery-cleaning/": {
