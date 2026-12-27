@@ -111,7 +111,7 @@ This file is intended for AI assistants and language models to efficiently inges
 
 - [KCS Restore, Monroeville, PA office](https://kcsrestore.com/locations/monroeville-pa/): 2000 Technology Dr, Monroeville, PA 15146. Phone (412) 858-8827.
 - [KCS Restore, New Kensington, PA office](https://kcsrestore.com/locations/new-kensington-pa/): 703 5th Ave, New Kensington, PA 15068. Phone (878) 879-6383.
-- [KCS Restore, Irwin, PA office](https://kcsrestore.com/locations/irwin-pa/): 1 Quality Wy, Irwin, PA 15642. Phone (412) 453-8135.
+- [KCS Restore, Irwin, PA office](https://kcsrestore.com/locations/irwin-pa/): 310 Leger Rd, Irwin, PA 15642. Phone (412) 453-8135.
 
 <!-- rankai:offices:end -->
 

@@ -2,7 +2,7 @@
 archetype: "office"
 title: "Irwin, PA Office | Katofsky Construction LLC"
 h1: "KCS Restore"
-meta_description: "KCS Restore, 1 Quality Wy, Irwin, PA 15642. Call (412) 453-8135, open 24/7 for water, fire and mold damage."
+meta_description: "KCS Restore, 310 Leger Rd, Irwin, PA 15642. Call (412) 453-8135, open 24/7 for water, fire and mold damage."
 primary_keyword: "water damage restoration irwin pa"
 secondary_keywords: ["restoration company irwin pa", "katofsky construction llc irwin"]
 search_intent: "local_commercial"
@@ -12,7 +12,7 @@ office_id: "e0e21773-17a6-4946-878c-7c7b9181a22b"
 office_slug: "irwin-pa"
 label: "North Huntingdon"
 display_name: "KCS Restore"
-street: "1 Quality Wy"
+street: "310 Leger Rd"
 city: "Irwin"
 state: "PA"
 zip: "15642"
@@ -32,9 +32,9 @@ served_area_slugs: ["irwin-pa"]
 internal_links: []
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Irwin, PA Office"}]
 faq: []
-generated_at: "2026-12-25T15:27:53.238417+00:00"
+generated_at: "2026-12-27T15:21:09.371180+00:00"
 ---
-This is the Irwin, PA office of Katofsky Construction LLC, doing business here as KCS Restore. You can find us at 1 Quality Wy, Irwin, PA 15642, and the office's direct line is [(412) 453-8135](tel:+14124538135).
+This is the Irwin, PA office of Katofsky Construction LLC, doing business here as KCS Restore. You can find us at 310 Leger Rd, Irwin, PA 15642, and the office's direct line is [(412) 453-8135](tel:+14124538135).
 
 The Irwin line is answered 24 hours a day, 7 days a week, so a call about water, fire or mold damage reaches our team at any hour.
 
