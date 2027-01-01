@@ -2,7 +2,7 @@
 archetype: "about"
 title: "About Katofsky Construction LLC | Pittsburgh Restoration Company"
 h1: "About Katofsky Construction LLC"
-meta_description: "Katofsky Construction LLC has served Pittsburgh since . Meet our IICRC-certified restoration team. Licensed, insured, locally owned."
+meta_description: "Katofsky Construction LLC serves Pittsburgh. Meet our IICRC-certified restoration team. Licensed, insured, locally owned."
 primary_keyword: "katofsky construction llc pittsburgh"
 secondary_keywords: ["local restoration company", "iicrc certified restoration", "licensed restoration contractor"]
 search_intent: "navigational_trust"
